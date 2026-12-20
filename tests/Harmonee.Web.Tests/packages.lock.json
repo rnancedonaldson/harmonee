@@ -24,9 +24,9 @@
       },
       "Meziantou.Analyzer": {
         "type": "Direct",
-        "requested": "[3.0.316, )",
-        "resolved": "3.0.316",
-        "contentHash": "rVlO2kooN6mAQEdhOpHTzCUA6Mp8s6MRQd6AlwhrQIr/IUujxlg0PEN5dyP8DSG4fe49T5zw4chdVM0A4+iQNA=="
+        "requested": "[3.0.358, )",
+        "resolved": "3.0.358",
+        "contentHash": "pq9MYKWHnFsV3qX7/jBMbKVqyoPrJA7OcFcWoo6WSKj5cO04F9tB0KV0iemm65PsIcuH9Ljilwi9l7yFkEFhFw=="
       },
       "Microsoft.Extensions.TimeProvider.Testing": {
         "type": "Direct",
