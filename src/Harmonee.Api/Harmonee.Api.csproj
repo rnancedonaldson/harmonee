@@ -3,7 +3,7 @@
     <Description>Harmonee HTTP API: composes the modules into a single deployable (modular monolith).</Description>
     <UserSecretsId>harmonee-api-7c1f6a52</UserSecretsId>
     <ContainerRepository>harmonee-api</ContainerRepository>
-    <ContainerFamily>noble-chiseled-extra</ContainerFamily>
+    <ContainerFamily>resolute-chiseled-extra</ContainerFamily>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Asp.Versioning.Http" />

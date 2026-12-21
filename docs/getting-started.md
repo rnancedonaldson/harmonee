@@ -8,7 +8,7 @@ This guide gets Harmonee running on your machine, first with **development sign-
 
 | Tool | Version | Notes |
 |---|---|---|
-| .NET SDK | 10.0.400 or later (see `global.json`) | `dotnet --version` |
+| .NET SDK | 11.0.100 or later (see `global.json`) | `dotnet --version` |
 | SQL Server | LocalDB (installed with Visual Studio) **or** Docker | LocalDB is used by default on Windows. |
 | Trusted HTTPS dev certificate | — | `dotnet dev-certs https --trust` (once per machine) |
 
