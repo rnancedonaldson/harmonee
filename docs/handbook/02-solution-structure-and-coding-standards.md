@@ -112,7 +112,7 @@ Consider **solution filters** (`.slnf`) for large repos (e.g., `Mobile.slnf` tha
 ```json
 {
   "sdk": {
-    "version": "10.0.100",
+    "version": "11.0.100",
     "rollForward": "latestFeature",
     "allowPrerelease": false
   },
@@ -129,7 +129,7 @@ Consider **solution filters** (`.slnf`) for large repos (e.g., `Mobile.slnf` tha
 ```xml
 <Project>
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <LangVersion>latest</LangVersion>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>

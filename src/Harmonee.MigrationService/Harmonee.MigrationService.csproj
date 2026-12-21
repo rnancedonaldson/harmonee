@@ -2,7 +2,7 @@
   <PropertyGroup>
     <Description>Applies every module's database migrations, then exits. Runs before the API in the Aspire app model.</Description>
     <ContainerRepository>harmonee-migrations</ContainerRepository>
-    <ContainerFamily>noble-chiseled-extra</ContainerFamily>
+    <ContainerFamily>resolute-chiseled-extra</ContainerFamily>
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\Shared\Harmonee.ServiceDefaults\Harmonee.ServiceDefaults.csproj" />

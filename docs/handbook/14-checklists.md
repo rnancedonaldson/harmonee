@@ -18,7 +18,7 @@
 
 ### Repository and solution
 - [ ] Repo created with branch protection on `main` (PR required, status checks, no force push), CODEOWNERS, PR template.
-- [ ] `global.json` pinning .NET 10 SDK (`rollForward: latestFeature`).
+- [ ] `global.json` pinning .NET 11 SDK (`rollForward: latestFeature`).
 - [ ] `Directory.Build.props` (nullable, warnings as errors, analyzers, lock files, NuGet audit).
 - [ ] `Directory.Packages.props` (Central Package Management).
 - [ ] `nuget.config` with `<clear/>` and package source mapping.

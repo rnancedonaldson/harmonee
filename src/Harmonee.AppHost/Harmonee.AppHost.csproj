@@ -1,4 +1,4 @@
-<Project Sdk="Aspire.AppHost.Sdk/13.6.4">
+<Project Sdk="Aspire.AppHost.Sdk/17.0.2">
   <PropertyGroup>
     <OutputType>Exe</OutputType>
     <Description>Aspire app model: runs the API, web app, migrations and database locally, and describes them for Azure deployment.</Description>
@@ -6,6 +6,8 @@
     <!-- Aspire's orchestration packages are OS-specific, so a lock file can't be shared between Windows and Linux. -->
     <RestorePackagesWithLockFile>false</RestorePackagesWithLockFile>
     <RestoreLockedMode>false</RestoreLockedMode>
+    <!-- Aspire 17 obsoletes Aspire.AppHost.Sdk (ASPIRE012). It still works; moving to AddDotnetProject is a follow-up. -->
+    <SuppressAspireAppHostSdkObsoleteWarning>true</SuppressAspireAppHostSdkObsoleteWarning>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Aspire.Hosting.Azure.Sql" />

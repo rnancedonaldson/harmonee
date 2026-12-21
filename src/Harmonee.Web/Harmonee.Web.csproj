@@ -3,7 +3,7 @@
     <Description>Harmonee web app: Blazor (static server rendering) and the browser's Backend-for-Frontend. Holds OIDC tokens server-side; the browser only gets an HTTP-only cookie.</Description>
     <UserSecretsId>harmonee-web-3e9d0b14</UserSecretsId>
     <ContainerRepository>harmonee-web</ContainerRepository>
-    <ContainerFamily>noble-chiseled-extra</ContainerFamily>
+    <ContainerFamily>resolute-chiseled-extra</ContainerFamily>
     <!-- Blazor adds an SDK-versioned package (Microsoft.AspNetCore.App.Internal.Assets), so the lock file would differ
          between SDK patch versions. Versions are still pinned by Central Package Management. -->
     <RestorePackagesWithLockFile>false</RestorePackagesWithLockFile>

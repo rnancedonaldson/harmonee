@@ -2,7 +2,7 @@
 
 Keep the whole family in tune: one shared place for the **family calendar, shopping lists, meal plans and notes**. Each family has one or more owners, and **custom roles** decide what each member can see and change. Platform administrators can find and fix any family's data, and everything they do is audit-logged.
 
-Built on .NET 10, ASP.NET Core, Blazor, EF Core, Aspire and Microsoft Entra External ID, following the [engineering handbook](docs/handbook/README.md).
+Built on .NET 11, ASP.NET Core, Blazor, EF Core, Aspire and Microsoft Entra External ID, following the [engineering handbook](docs/handbook/README.md).
 
 ## Quick start
 
@@ -12,7 +12,7 @@ dotnet run --project src/Harmonee.AppHost
 
 Open **https://localhost:7180** and sign in with any name (local development sign-in), or follow [Getting started](docs/getting-started.md) to use real accounts with Entra External ID.
 
-Requirements: .NET SDK 10.0.400+, SQL Server LocalDB (or Docker), and a trusted dev certificate (`dotnet dev-certs https --trust`).
+Requirements: .NET SDK 11.0.100+, SQL Server LocalDB (or Docker), and a trusted dev certificate (`dotnet dev-certs https --trust`).
 
 ## How it fits together
 
